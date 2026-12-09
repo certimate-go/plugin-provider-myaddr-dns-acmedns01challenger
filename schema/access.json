@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "myaddr-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "privateKeysMapping",
+        "valueType": "text",
+        "labelKey": "plugin.myaddr-dns.access.privateKeysMapping",
+        "required": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "plugin.myaddr-dns.name": "myaddr.{tools,dev,io}",
+  "plugin.myaddr-dns.description": "通过 myaddr.{tools,dev,io} 完成 ACME DNS-01 验证。",
+  "plugin.myaddr-dns.access.privateKeysMapping": "私有 密钥 映射",
+  "plugin.myaddr-dns.config.httpTimeout": "HTTP 超时"
+}

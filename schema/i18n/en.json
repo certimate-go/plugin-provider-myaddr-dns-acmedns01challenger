@@ -1,0 +1,6 @@
+{
+  "plugin.myaddr-dns.name": "myaddr.{tools,dev,io}",
+  "plugin.myaddr-dns.description": "ACME DNS-01 via myaddr.{tools,dev,io}.",
+  "plugin.myaddr-dns.access.privateKeysMapping": "Mapping between subdomains and private keys. The format is: `<subdomain1>:<private_key1>,<subdomain2>:<private_key2>,<subdomain3>:<private_key3>`",
+  "plugin.myaddr-dns.config.httpTimeout": "API request timeout in seconds"
+}
